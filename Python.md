@@ -80,11 +80,11 @@ TODO: add path
 
     * param
 
-      `web3` : 
+      `web3` : Target Server
 
-      `addr` :
+      `addr` : Target Address
 
-      `idx` :
+      `idx` : Target Variable Index
 
     ```python
     def get_storage_at(web3, addr, idx):
@@ -99,9 +99,9 @@ TODO: add path
 
     * param
 
-      `web3` :
+      `web3` : Target Server
 
-      `addr` :
+      `addr` : Target Address
 
     ```python
     def get_bytecode(web3, addr):
@@ -115,7 +115,7 @@ TODO: add path
 
     * param
 
-      `web3` :
+      `web3` : Target Server
 
     ```python
     def get_block(web3):
@@ -128,7 +128,15 @@ TODO: add path
     `create_contract(web3, file_name, contract_name, private_key)` is used to deploy solidity code.
 
     * param 
-        `web3` : 
+
+      `web3` : Target Server 
+
+      `file_name` : Target File(.sol) Name
+
+      `contract_name` : Deployed Contract Name
+
+      `private_key` : User Private Key
+      
     ```python
     def create_contract(web3, file_name, contract_name, private_key):
         compiled_sol = compile_source(open(file_name).read())
@@ -155,7 +163,17 @@ TODO: add path
 
     * param
 
-      `web3` : 
+      `web3` : Target Server
+
+      `private_key` : User Private Key
+
+      `to` : Target Address
+
+      `value` : Send Value
+
+      `call_func` : Call Function Name
+
+      `*argv` : Function Argument
 
     ```python
     def call_function(web3, private_key, to, value, call_func, *argv):
@@ -188,9 +206,9 @@ TODO: add path
 
   * param
 
-    `web3` :
+    `web3` : Target Server
 
-    `address` :
+    `address` : Target Address
 
   ```python
   def parse_code(web3, address):
