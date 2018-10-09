@@ -1,7 +1,7 @@
 **Python**
 * [Python Main Page](https://github.com/TEAM-C4B/pwneth/wiki/Python)
 * [Python Dependencies](https://github.com/TEAM-C4B/pwneth/wiki/Python#dependencies)
-* [Python Installation](https://github.com/TEAM-C4B/pwneth/wiki/Python#installations)
+* [Python Installation](https://github.com/TEAM-C4B/pwneth/wiki/Python#installation)
 * [Python Functions](https://github.com/TEAM-C4B/pwneth/wiki/Python#functions)
 
 **Javascript**
