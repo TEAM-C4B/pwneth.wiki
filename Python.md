@@ -10,7 +10,7 @@ Required python version 3.6.x
 ## Installation
 ```
 git clone https://github.com/TEAM-C4B/pwneth
-TODO: add path 
+export PYTHONPATH=Your_pwneth_Dir
 ```
 ## Functions
 ### Connection to server
